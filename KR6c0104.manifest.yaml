@@ -21,17 +21,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6c0104_000.yaml, hash: 'sha256:7cfee5ff7692b33637c7ca6de466fe1087e173673151c961663b720a2b13be82'}
+  - {seq: 0, filename: KR6c0104_000.yaml, hash: 'sha256:51d483bdf75d4cc773255f7f9c5a508438e8200c161576d6d9e29e7e04a378b8'}
   - {seq: 1, filename: KR6c0104_001.yaml, hash: 'sha256:3f69a820212ea9e26340c9624d7ff5ba0e02f9f86585441f314176fff8717bce'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0104_000.markers.yaml, hash: 'sha256:29be881c38d31a4262b98c80882caa3b96a1028835821165430edaa22680d3c5'}
+  - {seq: 0, role: markers, filename: assets/KR6c0104_000.markers.yaml, hash: 'sha256:ceeb174491a03b791a6887f6b26cd1eebb847249e06a4cafb78ccd4f2ee14950'}
   - {seq: 1, role: markers, filename: assets/KR6c0104_001.markers.yaml, hash: 'sha256:95d16915c0499575c5afbd1a7765406abd4895daa0926605b611eb14f4488f9d'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6c0104_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 梁朝傅大士頌金剛經序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0104_T_000-mulu-2
     span:
-    - front
+    - body
     - 336
     - 336
   label: 序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0104_T_000-mulu-3
     span:
-    - front
+    - body
     - 379
     - 379
   label: 淨口業真言
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0104_T_000-mulu-4
     span:
-    - front
+    - body
     - 399
     - 399
   label: 虛空菩薩普供養真言
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0104_T_000-mulu-5
     span:
-    - front
+    - body
     - 462
     - 462
   label: 發願文
@@ -467,7 +467,7 @@ table_of_contents:
   label: 心中心真言
   type: mulu
   level: 1
-hash: sha256:1f217f6dbda5c5f8d6ad7afa6f8dd65194129d2f929a730e6068dd9180343237
+hash: sha256:8d6cd4498c30bf97d0a6bcaf093ebae385e31a24e935005e453d5ee04746a4f2
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
